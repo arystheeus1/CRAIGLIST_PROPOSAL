@@ -28,7 +28,9 @@ Roles can overlap. Each member contributes to the code, written paper, and prese
 | Member | Primary roles |
 
 |Rania Dwayne A. Bravo | Project lead; front-end development; back-end development |
+
 | Lorea Joy Casicadan | UX researcher; QA and accessibility testing; front-end development; back-end development |
+
 | Lexanndra Aeyla Genovata | UI designer; UX researcher; front-end development; back-end development|
 
 ## Project Deliverables
